@@ -29,7 +29,7 @@ systemctl disable firewalld #Desabilita ele para não iniciado automaticamente e
 
 ---
 
-***Certifique-se que o estado do SELinux esteja ‘Permissive’ ou ‘Disable’. Acesse [SELinux](https://www.notion.so/SELinux-52dacbceb4b04cc7b77aabaea8cce4d7?pvs=21) caso necessite de alteração.***
+***Certifique-se que o estado do SELinux esteja ‘Permissive’ ou ‘Disable’. Acesse [SELinux](https://github.com/PatrickPenha/Linux/wiki/SELinux) caso necessite de alteração.***
 
 ```bash
 getenforce
